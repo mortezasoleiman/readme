@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: personal-site-deploy
-  cancel-in-progress: true
+  group: personal-site-deploy-v2
+  cancel-in-progress: false
 
 jobs:
   deploy:
